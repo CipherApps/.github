@@ -14,7 +14,7 @@ https://cipherapps.github.io/
 
 ###  Our Suite
 * **[CipherNotes](https://github.com/CipherApps/cipher-notes)** – Secure, AES-256 encrypted notes and checklists. Available now!
-* **CipherPass** – *Coming soon...*
+* **[CipherPass](https://github.com/CipherApps/cipher-pass)** – Offline-only, AES-256 encrypted password manager. Available now!
 
 ---
 
