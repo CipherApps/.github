@@ -24,6 +24,11 @@ All our apps are open-source and undergo manual review.
 <a href="https://apt.izzysoft.de/packages/dev.cipher.notes">
     <img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder_nofont.png" height="80" alt="Get it at IzzyOnDroid">
 </a>
+<a href="https://f-droid.org/packages/dev.cipher.notes/">
+    <img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
+    height="80"
+    alt="Get it on F-Droid">
+</a>
 
 ###  Contact
 Got questions or security reports? Reach us at: **cipher-apps@proton.me**
